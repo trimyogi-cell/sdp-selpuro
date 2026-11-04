@@ -400,6 +400,22 @@
           "jumlah": 75000
         }
       ]
+    },
+    {
+      "id": 8,
+      "noStor": "STR-261104-0005",
+      "tanggal": "2026-11-04",
+      "oleh": "Admin kelas 3",
+      "jumlah": 350000,
+      "catatan": "Setor Aktivitas Siswa",
+      "items": [
+        {
+          "nama": "AKTIVITAS SISWA",
+          "qty": 10,
+          "harga": 35000,
+          "jumlah": 350000
+        }
+      ]
     }
   ],
   "users": [
