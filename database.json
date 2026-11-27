@@ -2337,6 +2337,24 @@
       "waktu": "09.26.33",
       "dibayar": 146000,
       "kembalian": 0
+    },
+    {
+      "id": 114,
+      "noBayar": "BYR-261127-093726",
+      "tanggal": "2026-11-27",
+      "siswaId": 9,
+      "siswaNama": "NASYWA PUTRI TSALISA",
+      "siswaKelas": "3",
+      "jenisId": 10,
+      "jenisNama": "SERAGAM OLAH RAGA",
+      "kategori": "Lainnya",
+      "nominal": 75000,
+      "metode": "Tunai",
+      "keterangan": "",
+      "status": "Lunas",
+      "waktu": "09.37.26",
+      "dibayar": 75000,
+      "kembalian": 0
     }
   ]
 }
