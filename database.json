@@ -422,44 +422,50 @@
       "noStor": "STR-261201-0006",
       "tanggal": "2026-12-01",
       "oleh": "admin",
-      "jumlah": 623000,
+      "jumlah": 731000,
       "catatan": "",
       "items": [
         {
           "nama": "JURNAL 7 K",
-          "qty": 7,
+          "qty": 4,
           "harga": 18000,
-          "jumlah": 126000
+          "jumlah": 72000
         },
         {
           "nama": "BAHASA JAWA",
-          "qty": 7,
+          "qty": 4,
           "harga": 12000,
-          "jumlah": 84000
+          "jumlah": 48000
         },
         {
           "nama": "BAHASA INGGRIS",
-          "qty": 7,
+          "qty": 4,
           "harga": 12000,
-          "jumlah": 84000
+          "jumlah": 48000
         },
         {
           "nama": "PJOK",
-          "qty": 7,
+          "qty": 4,
           "harga": 12000,
-          "jumlah": 84000
+          "jumlah": 48000
         },
         {
           "nama": "PRAMUKA",
-          "qty": 7,
+          "qty": 4,
           "harga": 23000,
-          "jumlah": 161000
+          "jumlah": 92000
         },
         {
           "nama": "SENI RUPA",
-          "qty": 7,
+          "qty": 4,
           "harga": 12000,
-          "jumlah": 84000
+          "jumlah": 48000
+        },
+        {
+          "nama": "SERAGAM OLAH RAGA",
+          "qty": 5,
+          "harga": 75000,
+          "jumlah": 375000
         }
       ]
     }
