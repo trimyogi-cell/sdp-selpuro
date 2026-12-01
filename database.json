@@ -483,7 +483,7 @@
     {
       "id": 1,
       "username": "admin",
-      "password": "1dbdc6ac37832a9e0ae70a3a0ef17c48:6578890d2d1b748703c72a2ab93c48646ee253274e6732737ec01047135dc06edbe3053104c03166761103687499c5e24a21c0b1c9fe9f52891bc60b354c9520",
+      "password": "1ad4ad1475b25ccda374aeb1ada44d49:eab655eab5bf79c818262cf10912a575683f00e843bf6842807bfde194b291dee8ec8abc62ad131964224de1dff9f0beeaccfee0e02b92e30bff95a8ec4ba41e",
       "nama": "Administrator",
       "role": "admin",
       "status": "aktif"
@@ -491,7 +491,7 @@
     {
       "id": 2,
       "username": "operator",
-      "password": "630ea3c6d4db0c859ef53ef778b82e1a:8bd2055fb4e511e05d8d27fbd7d8fccb7faf7a0b3889fbb5bedd9f8022ebf00afb6b3af843ac02dc353627bab9ce521a48615f3d9ccd7243352a6cbdfad0b3fe",
+      "password": "2570fbc5d743e1c29849373370eb0b78:33c17b3ace7a763401998bc9f5a7cd5c9b711cf8e5c6d28c11ede2f8d4ba36a1528747b6c83f6b72a993cc021f8d2f5780fd5e34a1d593ccfa837325e073dca5",
       "nama": "Operator",
       "role": "operator",
       "status": "aktif"
