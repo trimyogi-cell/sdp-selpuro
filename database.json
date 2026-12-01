@@ -477,6 +477,28 @@
           "jumlah": 375000
         }
       ]
+    },
+    {
+      "id": 10,
+      "noStor": "STR-261201-0007",
+      "tanggal": "2026-12-01",
+      "oleh": "Admin",
+      "jumlah": 154000,
+      "catatan": "",
+      "items": [
+        {
+          "nama": "BTA",
+          "qty": 7,
+          "harga": 11000,
+          "jumlah": 77000
+        },
+        {
+          "nama": "AL HIKMAH",
+          "qty": 7,
+          "harga": 11000,
+          "jumlah": 77000
+        }
+      ]
     }
   ],
   "users": [
