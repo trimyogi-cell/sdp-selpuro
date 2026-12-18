@@ -2816,6 +2816,24 @@
       "waktu": "07.07.13",
       "dibayar": 150000,
       "kembalian": 4000
+    },
+    {
+      "id": 133,
+      "noBayar": "BYR-261218-090133",
+      "tanggal": "2026-12-18",
+      "siswaId": 14,
+      "siswaNama": "RETHA FARADINA YULDHA",
+      "siswaKelas": "3",
+      "jenisId": 11,
+      "jenisNama": "KURBAN",
+      "kategori": "Lainnya",
+      "nominal": 50000,
+      "metode": "Tunai",
+      "keterangan": "",
+      "status": "Lunas",
+      "waktu": "09.01.33",
+      "dibayar": 50000,
+      "kembalian": 0
     }
   ]
 }
