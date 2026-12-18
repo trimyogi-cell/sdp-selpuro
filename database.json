@@ -2816,6 +2816,24 @@
       "waktu": "07.07.13",
       "dibayar": 150000,
       "kembalian": 4000
+    },
+    {
+      "id": 133,
+      "noBayar": "BYR-261218-090309",
+      "tanggal": "2026-12-18",
+      "siswaId": 15,
+      "siswaNama": "VANIA OKTA EVARISTA",
+      "siswaKelas": "3",
+      "jenisId": 11,
+      "jenisNama": "KURBAN",
+      "kategori": "Lainnya",
+      "nominal": 50000,
+      "metode": "Tunai",
+      "keterangan": "",
+      "status": "Lunas",
+      "waktu": "09.03.09",
+      "dibayar": 50000,
+      "kembalian": 0
     }
   ]
 }
