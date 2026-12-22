@@ -589,6 +589,22 @@
           "jumlah": 77000
         }
       ]
+    },
+    {
+      "id": 11,
+      "noStor": "STR-261222-0008",
+      "tanggal": "2026-12-22",
+      "oleh": "Admin",
+      "jumlah": 375000,
+      "catatan": "",
+      "items": [
+        {
+          "nama": "SERAGAM OLAH RAGA",
+          "qty": 5,
+          "harga": 75000,
+          "jumlah": 375000
+        }
+      ]
     }
   ],
   "users": [
